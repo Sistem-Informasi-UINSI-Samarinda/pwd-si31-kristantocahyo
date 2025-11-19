@@ -27,4 +27,4 @@ $data = json_decode($json,TRUE);
     </table>
 </section>
 
-<?php include "includes /footer.php"?>    
+<?php include 'includes/footer.php'; ?>    
